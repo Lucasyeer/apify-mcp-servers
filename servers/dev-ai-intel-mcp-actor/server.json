@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Lucasyeer/dev-ai-intel-mcp",
+  "title": "GitHub, Hacker News, arXiv & RSS AI/Dev Intel MCP",
+  "description": "3-in-1 AI & developer intelligence MCP server aggregating rising GitHub repos, Hacker News Algoli...",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/innocuous_hologram/dev-ai-intel-mcp-actor",
+  "icons": [
+    {
+      "src": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/mHgHhGfldqh68YR0f-actor-rtvHJgOViMX0gkedB-Glkg6henwT-dev-ai-intel-icon.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://innocuous-hologram--dev-ai-intel-mcp-actor.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token formatted as 'Bearer <APIFY_TOKEN>' (get free $5/mo token at https://console.apify.com/settings/integrations)",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}

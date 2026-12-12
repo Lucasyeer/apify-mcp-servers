@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Lucasyeer/pdf-to-markdown-mcp",
+  "title": "PDF to Markdown, RAG Chunks & Metadata Extractor MCP",
+  "description": "Pure-JS PDF parser MCP server converting research papers, filings, and manuals into clean LLM Mar...",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/innocuous_hologram/pdf-to-markdown-mcp-actor",
+  "icons": [
+    {
+      "src": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/mHgHhGfldqh68YR0f-actor-iax2auzlzg4UJIy2I-edocx1cyU1-pdf-markdown-icon.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://innocuous-hologram--pdf-to-markdown-mcp-actor.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token formatted as 'Bearer <APIFY_TOKEN>' (get free $5/mo token at https://console.apify.com/settings/integrations)",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}

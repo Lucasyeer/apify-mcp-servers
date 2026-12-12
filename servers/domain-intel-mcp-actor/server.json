@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Lucasyeer/domain-intel-mcp",
+  "title": "Domain WHOIS, RDAP, DNS/DMARC, SSL & Tech Stack MCP",
+  "description": "Bulk domain intelligence MCP server: IANA RDAP/WHOIS registration, DoH SPF/DMARC/DKIM security sc...",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/innocuous_hologram/domain-intel-mcp-actor",
+  "icons": [
+    {
+      "src": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/mHgHhGfldqh68YR0f-actor-2L5B6xfLL59fcasOS-MZzHFho0Hh-domain-intel-icon.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://innocuous-hologram--domain-intel-mcp-actor.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token formatted as 'Bearer <APIFY_TOKEN>' (get free $5/mo token at https://console.apify.com/settings/integrations)",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}

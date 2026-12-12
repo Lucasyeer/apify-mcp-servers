@@ -1,0 +1,40 @@
+{
+  "mcpServers": {
+    "sec-edgar": {
+      "url": "https://innocuous-hologram--sec-edgar-mcp-actor.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    },
+    "domain-intel": {
+      "url": "https://innocuous-hologram--domain-intel-mcp-actor.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    },
+    "ai-readiness-geo": {
+      "url": "https://innocuous-hologram--ai-readiness-geo-mcp-actor.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    },
+    "pdf-to-markdown": {
+      "url": "https://innocuous-hologram--pdf-to-markdown-mcp-actor.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    },
+    "dev-ai-intel": {
+      "url": "https://innocuous-hologram--dev-ai-intel-mcp-actor.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    },
+    "email-verifier": {
+      "url": "https://innocuous-hologram--email-verifier-mcp-actor.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    }
+  }
+}

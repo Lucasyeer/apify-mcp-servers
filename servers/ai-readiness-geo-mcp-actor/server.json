@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Lucasyeer/ai-readiness-geo-mcp",
+  "title": "AI Readiness, llms.txt, robots.txt AI Bots & GEO/AEO MCP",
+  "description": "Website AI-search (GEO/AEO) auditor MCP: checks 16 AI bots in robots.txt (GPTBot/ClaudeBot/Perple...",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/innocuous_hologram/ai-readiness-geo-mcp-actor",
+  "icons": [
+    {
+      "src": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/mHgHhGfldqh68YR0f-actor-al2hO4qbTlclfLVDb-4eYsYUYzcq-ai-geo-icon.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://innocuous-hologram--ai-readiness-geo-mcp-actor.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token formatted as 'Bearer <APIFY_TOKEN>' (get free $5/mo token at https://console.apify.com/settings/integrations)",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}
